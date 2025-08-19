@@ -1,0 +1,6 @@
+// public/images/gallery-4.svg
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="300" fill="#FCE4EC"/>
+<path d="M100 100H300V200H100L150 150L100 100Z" fill="#E91E63"/>
+<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#4A4A4A">Snack & Jajanan</text>
+</svg>
